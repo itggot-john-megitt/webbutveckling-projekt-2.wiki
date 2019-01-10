@@ -1,4 +1,14 @@
 Welcome to the webbutveckling-projekt-2 wiki!
+## 2019-01-10
+#### Vad gick bra?
+Jag fixade min header och idéskapade lite mer kring hur navigationen på sidan ska gå till.
+
+#### Vad hade jag för problem?
+Att skala bilder beroende på plattform.
+
+#### Vad ska jag göra nästa gång?
+Göra main-delen i sidan och förhoppningsvis footer.
+
 ## 2018-12-20
 #### Vad gick bra?
 Att skapa en struktur för hemsidan i html och CSS.
