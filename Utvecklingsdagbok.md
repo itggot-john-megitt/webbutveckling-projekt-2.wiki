@@ -1,4 +1,14 @@
 Welcome to the webbutveckling-projekt-2 wiki!
+## 2019-01-24
+#### Vad gick bra?
+Att skapa en hamburgar-meny som fungerar i javascript och lägger en skugga över resten av sidan.
+
+#### Vad hade jag för problem?
+Att få javascript att hitta klasser och att ordna elementens djup så att fel saker inte täcker varandra.
+
+#### Vad ska jag göra nästa gång?
+I helgen: Allt som min skiss visar.
+
 ## 2019-01-10
 #### Vad gick bra?
 Jag fixade min header och idéskapade lite mer kring hur navigationen på sidan ska gå till.
